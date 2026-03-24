@@ -1,0 +1,1 @@
+{"name": "Tranquil Care Ltd", "short_name": "Tranquil Car", "start_url": "./index.html", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0284c7", "description": "Official App", "icons": [{"src": "", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
